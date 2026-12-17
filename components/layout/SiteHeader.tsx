@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import {
   ChartNoAxesColumn,
+  Clapperboard,
   Columns3,
   Gauge,
   History,
@@ -28,6 +29,7 @@ const nav = [
   { href: '/ip', label: '科小獬', icon: ShieldCheck },
   { href: '/columns', label: '普法专栏', icon: Columns3 },
   { href: '/station', label: '普法驿站', icon: MessageCircleQuestion },
+  { href: '/videos', label: '普法视频', icon: Clapperboard },
   { href: '/topics', label: '专题库', icon: Library },
   { href: '/quiz', label: '答题中心', icon: Gauge },
   { href: '/quiz-history', label: '答题记录', icon: History }
@@ -66,12 +68,12 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-0.5 lg:flex xl:gap-1">
           {nav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium text-foreground-soft transition-colors hover:bg-surface hover:text-brand-blue"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2 py-2 text-sm font-medium text-foreground-soft transition-colors hover:bg-surface hover:text-brand-blue xl:px-3"
             >
               <item.icon className="h-4 w-4" aria-hidden />
               {item.label}

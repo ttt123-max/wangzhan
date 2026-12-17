@@ -27,6 +27,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm text-foreground-soft">
             <li><Link className="hover:text-brand-blue" href="/columns">普法专栏</Link></li>
             <li><Link className="hover:text-brand-blue" href="/station">普法驿站</Link></li>
+            <li><Link className="hover:text-brand-blue" href="/videos">普法视频</Link></li>
             <li><Link className="hover:text-brand-blue" href="/topics">专题库</Link></li>
             <li><Link className="hover:text-brand-blue" href="/quiz">答题中心</Link></li>
           </ul>

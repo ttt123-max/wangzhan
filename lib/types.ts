@@ -69,3 +69,15 @@ export interface BrowsingRecord {
   entityId: number;
   viewedAt: string;
 }
+
+export interface SiteVideo {
+  id: number;
+  slug: string;
+  title: string;
+  summary: string;
+  category: string;
+  duration: string;
+  src: string;
+  poster: string;
+  order: number;
+}
